@@ -15,8 +15,7 @@ jobs:
           api-key: ${{ secrets.WIRO_API_KEY }}
           model: pruna/p-image
           prompt: "Vertical 9:16, stylized 3D animation still, dim simple bar, counter, one understated neon sign. Roxy opens the shutters of a small bar, deadpan expression, wide shot. A simple blank sign above the bar. Boris the cat sits on the counter. Consistent 3D model, muted colors, soft cinematic lighting. No text, no letters, no logo."
-          params: |
-            aspect_ratio: "9:16"
+          params: aspect_ratio: "9:16"
           download: true
 
       - name: Upload panels
